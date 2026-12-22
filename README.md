@@ -1,5 +1,7 @@
 # Forest loss across two Central African study areas
 
+[Portfolio study](https://csinga.github.io/projects/loss/) · [Figure 1](https://csinga.github.io/media/loss-1.jpg) · [Figure 2](https://csinga.github.io/media/loss-2.jpg)
+
 How much land surrounds a forest loss patch? Adding the buffers of neighboring patches can count a hectare several times. This workflow merges adjacent loss cells, applies a 10 ha threshold and measures the union around the retained patches.
 
 ## Original FACET analysis
