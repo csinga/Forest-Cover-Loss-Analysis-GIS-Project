@@ -1,0 +1,6 @@
+name: forest-loss
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - gdal>=3.6,<4
+  - numpy>=1.24

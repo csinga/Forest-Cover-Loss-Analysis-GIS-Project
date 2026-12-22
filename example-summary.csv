@@ -1,0 +1,3 @@
+site,patches,loss_ha,outside_200m_ha,outside_500m_ha,outside_1000m_ha,outside_10000m_ha
+demo_1,3,37.0,111.574,359.098,1021.923,39146.502
+demo_2,4,75.0,177.992,569.606,1597.956,47318.001
